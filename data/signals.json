@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:55:44+00:00",
+  "generated_at": "2026-12-19T04:47:57+00:00",
   "score": null,
   "coverage": 2,
   "required_coverage": 5,
@@ -23,291 +23,291 @@
       "frequency": "거래일",
       "provider": "DeanFi · S&P 500 구성종목 (비공식)",
       "source_url": "https://github.com/DeanFinancials/deanfi-data",
-      "status": "danger",
-      "value": "36.5%",
-      "observation_date": "2026-12-17",
+      "status": "watch",
+      "value": "43.1%",
+      "observation_date": "2026-12-18",
       "released_at": null,
-      "note": "50일선 위 종목 36.5% · A/D Line 20일선 하회",
+      "note": "50일선 위 종목 43.1% · A/D Line 20일선 하회",
       "history": [
         {
-          "date": "2026-09-10",
-          "value": 7159.0
-        },
-        {
           "date": "2026-09-11",
-          "value": 7337.0
+          "value": 7798.0
         },
         {
           "date": "2026-09-14",
-          "value": 7400.0
+          "value": 7861.0
         },
         {
           "date": "2026-09-15",
-          "value": 7220.0
+          "value": 7681.0
         },
         {
           "date": "2026-09-16",
-          "value": 7042.0
+          "value": 7503.0
         },
         {
           "date": "2026-09-17",
-          "value": 7129.0
+          "value": 7590.0
         },
         {
           "date": "2026-09-18",
-          "value": 6940.0
+          "value": 7401.0
         },
         {
           "date": "2026-09-21",
-          "value": 7025.0
+          "value": 7486.0
         },
         {
           "date": "2026-09-22",
-          "value": 7022.0
+          "value": 7483.0
         },
         {
           "date": "2026-09-23",
-          "value": 6863.0
+          "value": 7324.0
         },
         {
           "date": "2026-09-24",
-          "value": 6714.0
+          "value": 7175.0
         },
         {
           "date": "2026-09-25",
-          "value": 6868.0
+          "value": 7329.0
         },
         {
           "date": "2026-09-28",
-          "value": 6699.0
+          "value": 7160.0
         },
         {
           "date": "2026-09-29",
-          "value": 6600.0
+          "value": 7061.0
         },
         {
           "date": "2026-09-30",
-          "value": 6336.0
+          "value": 6797.0
         },
         {
           "date": "2026-10-01",
-          "value": 6434.0
+          "value": 6895.0
         },
         {
           "date": "2026-10-02",
-          "value": 6527.0
+          "value": 6988.0
         },
         {
           "date": "2026-10-05",
-          "value": 6661.0
+          "value": 7122.0
         },
         {
           "date": "2026-10-06",
-          "value": 6837.0
+          "value": 7298.0
         },
         {
           "date": "2026-10-07",
-          "value": 6613.0
+          "value": 7074.0
         },
         {
           "date": "2026-10-08",
-          "value": 6790.0
+          "value": 7251.0
         },
         {
           "date": "2026-10-09",
-          "value": 6925.0
+          "value": 7386.0
         },
         {
           "date": "2026-10-12",
-          "value": 7063.0
+          "value": 7524.0
         },
         {
           "date": "2026-10-13",
-          "value": 7093.0
+          "value": 7554.0
         },
         {
           "date": "2026-10-14",
-          "value": 7068.0
+          "value": 7529.0
         },
         {
           "date": "2026-10-15",
-          "value": 7325.0
+          "value": 7786.0
         },
         {
           "date": "2026-10-16",
-          "value": 7316.0
+          "value": 7777.0
         },
         {
           "date": "2026-10-19",
-          "value": 7170.0
+          "value": 7631.0
         },
         {
           "date": "2026-10-20",
-          "value": 7475.0
+          "value": 7936.0
         },
         {
           "date": "2026-10-21",
-          "value": 7534.0
+          "value": 7995.0
         },
         {
           "date": "2026-10-22",
-          "value": 7707.0
+          "value": 8168.0
         },
         {
           "date": "2026-10-23",
-          "value": 7477.0
+          "value": 7938.0
         },
         {
           "date": "2026-10-26",
-          "value": 7555.0
+          "value": 8016.0
         },
         {
           "date": "2026-10-27",
-          "value": 7546.0
+          "value": 8007.0
         },
         {
           "date": "2026-10-28",
-          "value": 7541.0
+          "value": 8002.0
         },
         {
           "date": "2026-10-29",
-          "value": 7848.0
+          "value": 8309.0
         },
         {
           "date": "2026-10-30",
-          "value": 7803.0
+          "value": 8264.0
         },
         {
           "date": "2026-11-02",
-          "value": 7994.0
+          "value": 8455.0
         },
         {
           "date": "2026-11-03",
-          "value": 7873.0
+          "value": 8334.0
         },
         {
           "date": "2026-11-04",
-          "value": 8124.0
+          "value": 8585.0
         },
         {
           "date": "2026-11-05",
-          "value": 7767.0
+          "value": 8228.0
         },
         {
           "date": "2026-11-06",
-          "value": 7637.0
+          "value": 8098.0
         },
         {
           "date": "2026-11-09",
-          "value": 7982.0
+          "value": 8443.0
         },
         {
           "date": "2026-11-10",
-          "value": 7983.0
+          "value": 8444.0
         },
         {
           "date": "2026-11-11",
-          "value": 8148.0
+          "value": 8609.0
         },
         {
           "date": "2026-11-12",
-          "value": 7895.0
+          "value": 8356.0
         },
         {
           "date": "2026-11-13",
-          "value": 8029.0
+          "value": 8490.0
         },
         {
           "date": "2026-11-16",
-          "value": 7825.0
+          "value": 8286.0
         },
         {
           "date": "2026-11-17",
-          "value": 7471.0
+          "value": 7932.0
         },
         {
           "date": "2026-11-18",
-          "value": 7443.0
+          "value": 7904.0
         },
         {
           "date": "2026-11-19",
-          "value": 7016.0
+          "value": 7477.0
         },
         {
           "date": "2026-11-20",
-          "value": 6765.0
+          "value": 7226.0
         },
         {
           "date": "2026-11-23",
-          "value": 7101.0
+          "value": 7562.0
         },
         {
           "date": "2026-11-24",
-          "value": 7297.0
-        },
-        {
-          "date": "2026-11-25",
-          "value": 7544.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": 7860.0
-        },
-        {
-          "date": "2026-11-30",
-          "value": 7739.0
-        },
-        {
-          "date": "2026-12-01",
-          "value": 7748.0
-        },
-        {
-          "date": "2026-12-02",
-          "value": 7900.0
-        },
-        {
-          "date": "2026-12-03",
-          "value": 7923.0
-        },
-        {
-          "date": "2026-12-04",
-          "value": 7989.0
-        },
-        {
-          "date": "2026-12-07",
           "value": 7758.0
         },
         {
+          "date": "2026-11-25",
+          "value": 8005.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 8321.0
+        },
+        {
+          "date": "2026-11-30",
+          "value": 8200.0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 8209.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 8361.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 8384.0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 8450.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 8219.0
+        },
+        {
           "date": "2026-12-08",
-          "value": 7703.0
+          "value": 8164.0
         },
         {
           "date": "2026-12-09",
-          "value": 7691.0
+          "value": 8152.0
         },
         {
           "date": "2026-12-10",
-          "value": 7247.0
+          "value": 7707.0
         },
         {
           "date": "2026-12-11",
-          "value": 7231.0
+          "value": 7690.0
         },
         {
           "date": "2026-12-14",
-          "value": 7019.0
+          "value": 7477.0
         },
         {
           "date": "2026-12-15",
-          "value": 6671.0
+          "value": 7128.0
         },
         {
           "date": "2026-12-16",
-          "value": 6776.0
+          "value": 7234.0
         },
         {
           "date": "2026-12-17",
-          "value": 7101.0
+          "value": 7562.0
+        },
+        {
+          "date": "2026-12-18",
+          "value": 7870.0
         }
       ]
     },
@@ -357,10 +357,10 @@
       "provider": "The Conference Board",
       "source_url": "https://www.conference-board.org/topics/us-leading-indicators/",
       "status": "unknown",
-      "value": "99.3",
-      "observation_date": "2026-10",
-      "released_at": "2026-11-19",
-      "note": "월간 연속 하락 판정에 필요한 7개 월 자료 중 2개 확보 · 수치는 정상 반영 중",
+      "value": "98.8",
+      "observation_date": "2026-11",
+      "released_at": "2026-12-18",
+      "note": "월간 연속 하락 판정에 필요한 7개 월 자료 중 3개 확보 · 수치는 정상 반영 중",
       "history": [
         {
           "date": "2026-09",
@@ -369,6 +369,10 @@
         {
           "date": "2026-10",
           "value": 99.3
+        },
+        {
+          "date": "2026-11",
+          "value": 98.8
         }
       ]
     },
@@ -379,21 +383,23 @@
       "provider": "Alpha Vantage · 섹터 ETF 종가",
       "source_url": "https://www.alphavantage.co/documentation/",
       "status": "normal",
-      "value": "-0.8%p",
-      "observation_date": "2026-12-17",
+      "value": "-0.7%p",
+      "observation_date": "2026-12-18",
       "released_at": null,
-      "note": "방어주 21거래일 평균 -3.1% / 경기민감주 -2.4% · 격차 -0.8%p",
+      "note": "방어주 21거래일 평균 -1.8% / 경기민감주 -1.1% · 격차 -0.7%p",
       "history": [
         {
-          "date": "2026-12-17",
-          "value": -0.762940260731996
+          "date": "2026-12-18",
+          "value": -0.7128444395162026
         }
       ]
     }
   ],
   "changes": [
-    "마켓 브레스: 관측값 2026-12-17 반영",
-    "방어주 중심 섹터 로테이션: 관측값 2026-12-17 반영"
+    "LEI 신규 발표 데이터 수집",
+    "마켓 브레스: danger → watch",
+    "미국 경기선행지수 LEI: 관측값 2026-11 반영",
+    "방어주 중심 섹터 로테이션: 관측값 2026-12-18 반영"
   ],
   "warnings": [
     "CAPE: HTTPSConnectionPool(host='www.econ.yale.edu', port=443): Max retries exceeded with url: /~shiller/data/ie_data.xls (Caused by NewC",
