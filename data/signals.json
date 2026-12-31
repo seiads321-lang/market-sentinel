@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:53:19+00:00",
+  "generated_at": "2026-12-31T05:54:36+00:00",
   "score": null,
   "coverage": 2,
   "required_coverage": 5,
@@ -23,16 +23,12 @@
       "frequency": "거래일",
       "provider": "DeanFi · S&P 500 구성종목 (비공식)",
       "source_url": "https://github.com/DeanFinancials/deanfi-data",
-      "status": "normal",
-      "value": "52.5%",
-      "observation_date": "2026-12-29",
+      "status": "watch",
+      "value": "44.1%",
+      "observation_date": "2026-12-30",
       "released_at": null,
-      "note": "50일선 위 종목 52.5% · A/D Line 20일선 상회",
+      "note": "50일선 위 종목 44.1% · A/D Line 20일선 상회",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 7486.0
-        },
         {
           "date": "2026-09-22",
           "value": 7479.0
@@ -308,6 +304,10 @@
         {
           "date": "2026-12-29",
           "value": 8743.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 8376.0
         }
       ]
     },
@@ -383,21 +383,21 @@
       "provider": "Alpha Vantage · 섹터 ETF 종가",
       "source_url": "https://www.alphavantage.co/documentation/",
       "status": "normal",
-      "value": "-1.4%p",
-      "observation_date": "2026-12-29",
+      "value": "-0.7%p",
+      "observation_date": "2026-12-30",
       "released_at": null,
-      "note": "방어주 21거래일 평균 -1.8% / 경기민감주 -0.4% · 격차 -1.4%p",
+      "note": "방어주 21거래일 평균 -2.0% / 경기민감주 -1.4% · 격차 -0.7%p",
       "history": [
         {
-          "date": "2026-12-29",
-          "value": -1.3886956307111602
+          "date": "2026-12-30",
+          "value": -0.6583107797350569
         }
       ]
     }
   ],
   "changes": [
-    "마켓 브레스: 관측값 2026-12-29 반영",
-    "방어주 중심 섹터 로테이션: 관측값 2026-12-29 반영"
+    "마켓 브레스: normal → watch",
+    "방어주 중심 섹터 로테이션: 관측값 2026-12-30 반영"
   ],
   "warnings": [
     "CAPE: HTTPSConnectionPool(host='www.econ.yale.edu', port=443): Max retries exceeded with url: /~shiller/data/ie_data.xls (Caused by NewC",
